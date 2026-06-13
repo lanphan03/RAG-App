@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Vector database (local data)
+doc-qa-app/chroma_db/
+doc-qa-app/chroma_db_test/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
